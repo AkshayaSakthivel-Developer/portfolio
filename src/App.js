@@ -150,48 +150,26 @@ function App() {
       {/* ================= SKILLS ================= */}
       <section id="skills" className="section skills-section">
         <p className="section-subtitle">WHAT I WORK WITH</p>
-
-        <h2>My Skills</h2>
-
+        <h2>My Technical Skills</h2>
         <div className="skills">
-          <div className="skill-category">
-            <h3>Frontend Development</h3>
+          <div className="skill-category featured-skill">
+            <h3>MERN Stack & Frontend Development</h3>
             <div className="skill-items">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>React.js</span>
-              <span>Redux</span>
-              <span>Bootstrap</span>
+              <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span>
+              <span>JavaScript (ES6+)</span><span>Redux</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span>
             </div>
           </div>
-
           <div className="skill-category">
             <h3>Backend Development</h3>
-            <div className="skill-items">
-              <span>Python</span>
-              <span>Django</span>
-              <span>Node.js</span>
-              <span>Express.js</span>
-              <span>REST APIs</span>
-            </div>
+            <div className="skill-items"><span>Node.js</span><span>Express.js</span><span>Python</span><span>Django</span><span>REST APIs</span><span>JWT Authentication</span></div>
           </div>
-
           <div className="skill-category">
-            <h3>Database</h3>
-            <div className="skill-items">
-              <span>MySQL</span>
-              <span>MongoDB</span>
-              <span>SQL</span>
-            </div>
+            <h3>Databases</h3>
+            <div className="skill-items"><span>MongoDB</span><span>MySQL</span><span>SQL</span></div>
           </div>
-
           <div className="skill-category">
-            <h3>Development Tools</h3>
-            <div className="skill-items">
-              <span>Git</span>
-              <span>GitHub</span>
-            </div>
+            <h3>Tools & Platforms</h3>
+            <div className="skill-items"><span>Git</span><span>GitHub</span><span>Visual Studio Code</span><span>Vercel</span><span>Render</span></div>
           </div>
         </div>
       </section>
@@ -229,8 +207,9 @@ function App() {
               rel="noopener noreferrer"
               className="project-btn"
             >
-              View Project →
+              View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Deployment in progress</p>
           </div>
 
           {/* MAJOR PROJECT 2 */}
@@ -240,25 +219,21 @@ function App() {
             <h3>Social Media App</h3>
 
             <p>
-              A React-based social media application designed to provide
-              an interactive user experience with reusable components
-              and state management using Redux.
+              A full-stack social networking application with user authentication,
+              profiles, posts, profile photo uploads and real-time chat. Includes
+              protected routes and two-factor authentication.
             </p>
 
             <div className="project-tech">
-              <span>React</span>
-              <span>Redux</span>
-              <span>JavaScript</span>
+              <span>React.js</span><span>Redux</span><span>JavaScript</span>
+              <span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+              <span>JWT</span><span>Socket.IO</span><span>Multer</span>
             </div>
 
-            <a
-              href="https://github.com/AkshayaSakthivel-Developer/Social-Media-App"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-btn"
-            >
-              View Project →
-            </a>
+            <div className="project-actions">
+              <a href="https://social-media-app-delta-silk-42.vercel.app/" target="_blank" rel="noopener noreferrer" className="project-btn">Live Demo →</a>
+              <a href="https://github.com/AkshayaSakthivel-Developer/Social-Media-App" target="_blank" rel="noopener noreferrer" className="project-btn github-btn">GitHub →</a>
+            </div>
           </div>
 
           {/* MAJOR PROJECT 3 */}
@@ -287,10 +262,13 @@ function App() {
               rel="noopener noreferrer"
               className="project-btn"
             >
-              View Project →
+              View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Deployment in progress</p>
           </div>
         </div>
+
+        <p className="project-link-note">GitHub links are available for the projects below. Live demo links will be added as each project is deployed.</p>
 
         {/* ================= MINI PROJECTS ================= */}
         <h2 className="mini-title">Mini Projects</h2>
@@ -315,6 +293,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/Akshu-Fitness" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 2 */}
@@ -335,6 +314,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/Sumendhra-Cart" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 3 */}
@@ -358,6 +338,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/Digital-Resume" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 4 */}
@@ -379,6 +360,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/Bootstrap-Registration-Form" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 5 */}
@@ -403,6 +385,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/JavaScript-Todo-List" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 6 */}
@@ -427,6 +410,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/JavaScript-Registration-Form" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 7 */}
@@ -453,6 +437,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/Live-News-API" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 8 */}
@@ -477,6 +462,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/React-Ecommerce-App" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 9 */}
@@ -502,6 +488,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/React-Todo-List" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 10 */}
@@ -528,6 +515,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/React-Weather-App" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 11 */}
@@ -555,6 +543,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/React-Movie-Search-App" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 12 */}
@@ -579,6 +568,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/React-Book-Library" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 13 */}
@@ -607,6 +597,7 @@ function App() {
             >
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
           {/* 14 */}
@@ -634,6 +625,7 @@ function App() {
             <a href="https://github.com/AkshayaSakthivel-Developer/Book-Store-MERN-Application" target="_blank" rel="noopener noreferrer">
               View GitHub →
             </a>
+            <p className="deployment-note">Live demo: Not deployed yet</p>
           </div>
 
         </div>
